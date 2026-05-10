@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+venv/
+.env/
+
+# Robot Framework Results
+results/
+reports/
+log.html
+report.html
+output.xml
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Pytest Cache
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
