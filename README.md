@@ -12,11 +12,11 @@ This project is an API automation testing framework built using:
 
 The framework is designed for scalable REST API testing with reusable keywords, externalized test data, and clean project organization.
 
-Framework Design
-Modular Keyword-Driven Approach
-API requests are abstracted into reusable keywords
-Common session handling is centralized
-Tests remain readable and maintainable
+# Framework Design
+- Modular Keyword-Driven Approach
+- API requests are abstracted into reusable keywords
+- Common session handling is centralized
+- Tests remain readable and maintainable
 
 ---
 # Example Execution
